@@ -1,0 +1,32 @@
+# ===== Visual Studio =====
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# ===== Build =====
+bin/
+obj/
+Debug/
+Release/
+
+# ===== NuGet =====
+packages/
+
+# ===== Publish =====
+publish/
+
+# ===== OS =====
+Thumbs.db
+.DS_Store
+
+# ===== ENV / SECRET =====
+.env
+config.ini
+secrets.json
+
+# ===== Backup =====
+*.bak
+*.tmp
+*.user
