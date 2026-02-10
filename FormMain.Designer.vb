@@ -1,9 +1,9 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class FormMain
     Inherits System.Windows.Forms.Form
 
     'Form overrides dispose to clean up the component list.
-    <System.Diagnostics.DebuggerNonUserCode()> _
+    <System.Diagnostics.DebuggerNonUserCode()>
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
             If disposing AndAlso components IsNot Nothing Then
@@ -19,8 +19,7 @@ Partial Class FormMain
 
     'NOTE: The following procedure is required by the Windows Form Designer
     'It can be modified using the Windows Form Designer.  
-    'Do not modify it using the code editor.
-    <System.Diagnostics.DebuggerStepThrough()> _
+    <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(FormMain))
         Panel1 = New Panel()
@@ -63,7 +62,7 @@ Partial Class FormMain
         Panel1.Dock = DockStyle.Left
         Panel1.Location = New Point(0, 0)
         Panel1.Name = "Panel1"
-        Panel1.Size = New Size(315, 810)
+        Panel1.Size = New Size(315, 900) ' Tinggi naik ke 900
         Panel1.TabIndex = 0
         ' 
         ' btnLogout
@@ -71,7 +70,7 @@ Partial Class FormMain
         btnLogout.FlatAppearance.BorderSize = 0
         btnLogout.FlatStyle = FlatStyle.System
         btnLogout.ForeColor = Color.Red
-        btnLogout.Location = New Point(150, 729)
+        btnLogout.Location = New Point(150, 810) ' Posisi disesuaikan tinggi baru
         btnLogout.Name = "btnLogout"
         btnLogout.Size = New Size(150, 69)
         btnLogout.TabIndex = 8
@@ -215,7 +214,7 @@ Partial Class FormMain
         Panel2.Dock = DockStyle.Top
         Panel2.Location = New Point(315, 0)
         Panel2.Name = "Panel2"
-        Panel2.Size = New Size(1096, 66)
+        Panel2.Size = New Size(1285, 66) ' Lebar disesuaikan
         Panel2.TabIndex = 1
         ' 
         ' UcVlueRcp1
@@ -225,7 +224,7 @@ Partial Class FormMain
         UcVlueRcp1.Location = New Point(0, 0)
         UcVlueRcp1.Margin = New Padding(9, 7, 9, 7)
         UcVlueRcp1.Name = "UcVlueRcp1"
-        UcVlueRcp1.Size = New Size(1411, 810)
+        UcVlueRcp1.Size = New Size(1600, 900)
         UcVlueRcp1.TabIndex = 2
         ' 
         ' UcMark1
@@ -235,7 +234,7 @@ Partial Class FormMain
         UcMark1.Location = New Point(0, 0)
         UcMark1.Margin = New Padding(9, 7, 9, 7)
         UcMark1.Name = "UcMark1"
-        UcMark1.Size = New Size(1411, 810)
+        UcMark1.Size = New Size(1600, 900)
         UcMark1.TabIndex = 3
         ' 
         ' UcClass1
@@ -245,7 +244,7 @@ Partial Class FormMain
         UcClass1.Location = New Point(0, 0)
         UcClass1.Margin = New Padding(9, 7, 9, 7)
         UcClass1.Name = "UcClass1"
-        UcClass1.Size = New Size(1411, 810)
+        UcClass1.Size = New Size(1600, 900)
         UcClass1.TabIndex = 4
         ' 
         ' UcAnnounce1
@@ -255,7 +254,7 @@ Partial Class FormMain
         UcAnnounce1.Location = New Point(0, 0)
         UcAnnounce1.Margin = New Padding(9, 7, 9, 7)
         UcAnnounce1.Name = "UcAnnounce1"
-        UcAnnounce1.Size = New Size(1411, 810)
+        UcAnnounce1.Size = New Size(1600, 900)
         UcAnnounce1.TabIndex = 5
         ' 
         ' UcTimeline1
@@ -265,25 +264,46 @@ Partial Class FormMain
         UcTimeline1.Location = New Point(0, 0)
         UcTimeline1.Margin = New Padding(9, 7, 9, 7)
         UcTimeline1.Name = "UcTimeline1"
-        UcTimeline1.Size = New Size(1411, 810)
+        UcTimeline1.Size = New Size(1600, 900)
         UcTimeline1.TabIndex = 6
         ' 
         ' UserControlMenu1
         ' 
-        UserControlMenu1.Dock = DockStyle.Fill
-        UserControlMenu1.Font = New Font("Segoe UI Black", 22.125F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        UserControlMenu1.Location = New Point(0, 0)
-        UserControlMenu1.Margin = New Padding(9, 7, 9, 7)
-        UserControlMenu1.Name = "UserControlMenu1"
-        UserControlMenu1.Size = New Size(1411, 810)
-        UserControlMenu1.TabIndex = 7
+        'UserControlMenu1.Dock = DockStyle.Fill
+        'UserControlMenu1.Font = New Font("Segoe UI Black", 22.125F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        'UserControlMenu1.Location = New Point(0, 0)
+        'UserControlMenu1.Margin = New Padding(9, 7, 9, 7)
+        'UserControlMenu1.Name = "UserControlMenu1"
+        'UserControlMenu1.Size = New Size(1600, 900)
+        'UserControlMenu1.TabIndex = 7
+
+        Me.UserControlMenu1.Dock = System.Windows.Forms.DockStyle.None
+        Me.UserControlMenu1.Location = New System.Drawing.Point(315, 66)
+        Me.UserControlMenu1.Name = "UserControlMenu1"
+        Me.UserControlMenu1.Size = New System.Drawing.Size(1000, 834)
+        Me.UserControlMenu1.Anchor = CType((((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom) _
+            Or System.Windows.Forms.AnchorStyles.Left) _
+            Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+
+        Me.UserControlMenu1.TabIndex = 7
+
+        ''Di dalam InitializeComponent FormMain
+        'Me.UserControlMenu1.Location = New System.Drawing.Point(315, 66) ' 315 adalah lebar sidebar biru kamu
+        'Me.UserControlMenu1.Name = "UserControlMenu1"
+        'Me.UserControlMenu1.Size = New System.Drawing.Size(1285, 834) ' Sisa layar
+        'Me.UserControlMenu1.TabIndex = 7
+        ''Me.UserControlMenu1.Anchor = CType((((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Bottom) _
+        ''    Or System.Windows.Forms.AnchorStyles.Left) _
+        ''    Or System.Windows.Forms.AnchorStyles.Right), System.Windows.Forms.AnchorStyles)
+        '' JANGAN PAKAI DockStyle.Fill, biarkan kosong atau pakai None/Anchor
+        'Me.UserControlMenu1.Dock = System.Windows.Forms.DockStyle.None
         ' 
         ' FormMain
         ' 
-        AutoScaleDimensions = New SizeF(15F, 37F)
+        AutoScaleDimensions = New SizeF(15.0F, 37.0F)
         AutoScaleMode = AutoScaleMode.Font
         BackgroundImageLayout = ImageLayout.Stretch
-        ClientSize = New Size(1411, 810)
+        ClientSize = New Size(1600, 900) ' REVISI UKURAN DI SINI
         Controls.Add(Panel2)
         Controls.Add(Panel1)
         Controls.Add(UserControlMenu1)
